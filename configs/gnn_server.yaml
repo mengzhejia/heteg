@@ -1,0 +1,22 @@
+# Full grid background job. No random candidate cap; budgets pause and resume.
+tasks:
+  - {dataset: WebKB, model: GINE}
+  - {dataset: DDInter2, model: GPR-GNN}
+seeds: [42]
+gpus: [1, 2, 3]
+snapshot_code: true
+search_strategy: grid
+smoke_epochs: 2
+epochs: 500
+patience: 50
+timeout_seconds: 7200
+training_defaults: {warmup_epochs: 5, eval_period: 4}
+search:
+  strategy: grid
+  trial_epochs: 300
+  patience: 50
+  include_reference: true
+  max_new_trials: null
+  max_seconds: null
+  # The model registry supplies source-aware 3-value defaults. Copy/edit space
+  # from train_grid.yaml to override, or supply by_model/by_dataset_model.

@@ -1,0 +1,54 @@
+{
+  "H2GB": {
+    "repository": "https://github.com/junhongmit/H2GB",
+    "commit": "d3b49db63ad66f8a3282dbe699d50ce10ed3062a",
+    "licenses": [
+      "H2GB_LICENSE"
+    ],
+    "license_status": "license file retained"
+  },
+  "NodeFormer": {
+    "repository": "https://github.com/qitianwu/NodeFormer",
+    "commit": "63badf228ccbea1a623903d516e9cc4b6a8e7e9d",
+    "licenses": [],
+    "license_status": "no root license found; redistribution requires review"
+  },
+  "SGFormer": {
+    "repository": "https://github.com/qitianwu/SGFormer",
+    "commit": "87d36a9b90174569f47531d3f17ea882b84b9626",
+    "licenses": [
+      "SGFormer_LICENSE"
+    ],
+    "license_status": "license file retained"
+  },
+  "GPRGNN": {
+    "repository": "https://github.com/jianhao2016/GPRGNN",
+    "commit": "4e0a7ee5435058b70eaec3c23c55fb96dc37f2d5",
+    "licenses": [],
+    "license_status": "no root license found; redistribution requires review"
+  },
+  "JacobiConv": {
+    "repository": "https://github.com/GraphPKU/JacobiConv",
+    "commit": "5e9e671fac63e680e0681fa9b4d8074960d2d65e",
+    "licenses": [],
+    "license_status": "no root license found; redistribution requires review"
+  },
+  "GrokFormer": {
+    "repository": "https://github.com/GGA23/GrokFormer",
+    "commit": "014944357beaec6ab8dc45951466c56b734588d8",
+    "licenses": [],
+    "license_status": "no root license found; redistribution requires review"
+  },
+  "G2Former": {
+    "repository": "https://github.com/Thankstaro/G-2Former",
+    "commit": "310bac52b6eee08d24a8e72db0cb1e3f4c70fbbc",
+    "licenses": [],
+    "license_status": "no root license found; redistribution requires review"
+  },
+  "H2GCN": {
+    "repository": "https://github.com/GemsLab/H2GCN",
+    "commit": "f45c45b61000e6cb63e864227fab354910f2bb42",
+    "licenses": [],
+    "license_status": "no root license found; redistribution requires review"
+  }
+}

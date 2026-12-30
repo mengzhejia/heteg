@@ -1,0 +1,145 @@
+{
+  "data_root": "data",
+  "models": {
+    "qwen05": {
+      "display": "Qwen2.5-0.5B-Instruct",
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "path": "models/Qwen2.5-0.5B-Instruct",
+      "download": true,
+      "min_free_mib": 6144
+    },
+    "qwen3": {
+      "display": "Qwen2.5-3B-Instruct",
+      "repo": "Qwen/Qwen2.5-3B-Instruct",
+      "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+      "path": "models/Qwen2.5-3B-Instruct",
+      "download": true,
+      "min_free_mib": 12288
+    },
+    "qwen7": {
+      "display": "Qwen2.5-7B-Instruct",
+      "repo": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "path": "models/Qwen2.5-7B-Instruct",
+      "download": true,
+      "min_free_mib": 21504,
+      "training_overrides": {
+        "gpu_min_free_mib": 21504,
+        "gpu_wait_seconds": 10,
+        "gpu_placement_retries": 3
+      }
+    },
+    "llama31": {
+      "display": "Llama-3.1-8B-Instruct",
+      "repo": "meta-llama/Llama-3.1-8B-Instruct",
+      "path": "models/Llama-3.1-8B-Instruct",
+      "download": false,
+      "min_free_mib": 22528,
+      "training_overrides": {
+        "gpu_min_free_mib": 22528,
+        "gpu_wait_seconds": 10,
+        "gpu_placement_retries": 3
+      }
+    }
+  },
+  "config": {
+    "seed": 42,
+    "device": "auto",
+    "dtype": "bfloat16",
+    "max_length": 512,
+    "max_new_tokens": 12,
+    "batch_size": 1,
+    "eval_batch_size": 8,
+    "gradient_accumulation_steps": 16,
+    "epochs": 3,
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.03,
+    "scheduler": "cosine",
+    "max_grad_norm": 1.0,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "gradient_checkpointing": true,
+    "prompt": "node_classification_v1",
+    "checkpoint_steps": 20,
+    "limits": {},
+    "threads": 4,
+    "search": {
+      "space": {
+        "lr": [
+          5e-05,
+          0.0001,
+          0.0002
+        ],
+        "epochs": [
+          3,
+          5
+        ]
+      }
+    }
+  },
+  "reused": [],
+  "tasks": [
+    {
+      "key": "qwen05/WebKB",
+      "model": "qwen05",
+      "dataset": "WebKB"
+    },
+    {
+      "key": "qwen05/DDInter2",
+      "model": "qwen05",
+      "dataset": "DDInter2"
+    },
+    {
+      "key": "qwen3/WebKB",
+      "model": "qwen3",
+      "dataset": "WebKB"
+    },
+    {
+      "key": "qwen3/DDInter2",
+      "model": "qwen3",
+      "dataset": "DDInter2"
+    },
+    {
+      "key": "llama31/WebKB",
+      "model": "llama31",
+      "dataset": "WebKB"
+    },
+    {
+      "key": "llama31/DDInter2",
+      "model": "llama31",
+      "dataset": "DDInter2"
+    },
+    {
+      "key": "qwen7/WebKB",
+      "model": "qwen7",
+      "dataset": "WebKB"
+    },
+    {
+      "key": "qwen7/DDInter2",
+      "model": "qwen7",
+      "dataset": "DDInter2"
+    }
+  ],
+  "datasets": [
+    "WebKB",
+    "DDInter2"
+  ],
+  "seeds": [
+    42,
+    43
+  ],
+  "gpus": [
+    1,
+    2,
+    3
+  ],
+  "protocol": "Per pair seed42 validation grid selection, selected configuration reused for seed43. Ordinary all-linear LoRA only.",
+  "dataset_overrides": {
+    "DDInter2": {
+      "prompt": "atc_node_classification_v1"
+    }
+  }
+}

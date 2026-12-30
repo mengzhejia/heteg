@@ -1,0 +1,503 @@
+# Installed reader defaults: complete per-method grids; plugin methods use their registered grids.
+training:
+  seed: 42
+  device: auto
+  epochs: 500
+  patience: 50
+  warmup_epochs: 5
+  eval_period: 4
+  threads: 4
+search:
+  strategy: grid
+  trial_epochs: 300
+  patience: 50
+  include_reference: true
+  max_new_trials: null
+  max_seconds: null
+  by_dataset_model:
+    DDInter2/GINE:
+      space:
+        lr:
+        - 5.0e-05
+        - 0.0005
+        - 0.001
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.01
+        dropout:
+        - 0.0
+        - 0.1
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+  by_model:
+    GCN:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    GraphSAGE:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    ChebNet:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    APPNP:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+    NodeFormer:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    SGFormer:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    FAGCN:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    GPR-GNN:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        K:
+        - 2
+        - 10
+        - 20
+      grids:
+      - Init:
+        - PPR
+        alpha:
+        - 0.1
+        - 0.5
+        - 0.9
+        dprate:
+        - 0.0
+        - 0.2
+        - 0.5
+      - Init:
+        - SGC
+        alpha:
+        - 1
+        dprate:
+        - 0.0
+        - 0.2
+        - 0.5
+    MixHop:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    LINKX:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    H2GCN:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    JacobiGNN:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.1
+        - 0.5
+        K:
+        - 2
+        - 10
+        - 20
+        jacobi_a:
+        - 0.0
+        - 0.5
+        - 1.0
+        jacobi_b:
+        - 0.0
+        - 0.5
+        - 1.0
+        pcd_alpha:
+        - 0.5
+        - 1.0
+        - 2.0
+    GrokFormer:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    G2Former:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    GATv2:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    GeneralConv:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    GINE:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    UniMP:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    PDN:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4
+    PNA:
+      space:
+        lr:
+        - 0.0005
+        - 0.001
+        - 0.003
+        weight_decay:
+        - 0.0
+        - 1.0e-05
+        - 0.0001
+        dropout:
+        - 0.0
+        - 0.2
+        - 0.5
+        hidden_channels:
+        - 32
+        - 128
+        - 256
+        num_layers:
+        - 2
+        - 3
+        - 4

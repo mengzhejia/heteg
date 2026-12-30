@@ -1,0 +1,7 @@
+include README.md RESULTS.md TODO.md requirements.txt
+recursive-include configs *.yaml *.json
+recursive-include scripts *.py *.sh
+recursive-include tests *.py
+recursive-include tests/fixtures *.yaml
+global-exclude *.py[cod]
+prune runs

@@ -1,0 +1,67 @@
+# Historical compatibility fixture only; public Trainer defaults use exhaustive grid search.
+# Separate, bounded rerun: unchanged model implementation and training loss.
+tasks:
+  - {dataset: WebKB, model: GINE}
+  - {dataset: DDInter2, model: GINE}
+  - {dataset: DDInter2, model: PDN}
+  - {dataset: DDInter2, model: GPR-GNN}
+  - {dataset: DDInter2, model: JacobiGNN}
+seeds: [42]
+gpus: [1, 2, 3]
+baseline_run: runs/legacy_baseline
+search_strategy: expanded_random_v1
+search_seed: 20261221
+snapshot_code: true
+smoke_epochs: 2
+trials: 24
+trial_epochs: 300
+trial_patience: 100
+epochs: 500
+patience: 100
+timeout_seconds: 7200
+search_space:
+  lr: &learning_rates [0.00001, 0.00005, 0.0001, 0.0003, 0.0005, 0.001, 0.003, 0.01]
+  weight_decay: &decays [0.0, 0.00001, 0.0001, 0.0005, 0.001, 0.01]
+  hidden_channels: [32, 64, 128, 256]
+  dropout: &dropouts [0.0, 0.1, 0.2, 0.4, 0.5, 0.7]
+  num_layers: [2, 3, 4]
+model_defaults:
+  GPR-GNN: {K: 10, alpha: 0.1}
+  JacobiGNN: {K: 10, jacobi_a: 1.0, jacobi_b: 1.0, pcd_alpha: 1.0}
+search_space_by_model:
+  GPR-GNN:
+    lr: *learning_rates
+    weight_decay: *decays
+    hidden_channels: [32, 64, 128, 256]
+    dropout: *dropouts
+    K: [2, 5, 10, 20]
+    alpha: [0.05, 0.1, 0.2, 0.5, 0.9]
+  JacobiGNN:
+    lr: *learning_rates
+    weight_decay: *decays
+    dropout: *dropouts
+    K: [2, 5, 10, 20]
+    jacobi_a: [-0.5, 0.0, 0.5, 1.0, 2.0]
+    jacobi_b: [-0.5, 0.0, 0.5, 1.0, 2.0]
+    pcd_alpha: [0.5, 1.0, 2.0]
+initial_candidates:
+  GINE:
+    - {lr: 0.0001, hidden_channels: 64, dropout: 0.0, num_layers: 2}
+    - {lr: 0.0005, hidden_channels: 128, dropout: 0.0, num_layers: 2}
+    - {lr: 0.001, hidden_channels: 128, dropout: 0.1, num_layers: 2}
+    - {lr: 0.003, hidden_channels: 256, dropout: 0.2, num_layers: 2}
+  PDN:
+    - {lr: 0.0005, hidden_channels: 128, dropout: 0.0, num_layers: 2}
+    - {lr: 0.001, hidden_channels: 256, dropout: 0.0, num_layers: 2}
+    - {lr: 0.003, hidden_channels: 128, dropout: 0.1, num_layers: 2}
+    - {lr: 0.01, weight_decay: 0.0, hidden_channels: 256, dropout: 0.2, num_layers: 2}
+  GPR-GNN:
+    - {lr: 0.003, dropout: 0.2, K: 2, alpha: 0.5}
+    - {lr: 0.01, dropout: 0.2, K: 5, alpha: 0.5}
+    - {lr: 0.003, dropout: 0.1, K: 10, alpha: 0.9}
+    - {lr: 0.001, dropout: 0.0, K: 20, alpha: 0.2}
+  JacobiGNN:
+    - {lr: 0.001, dropout: 0.0, K: 2, jacobi_a: 0.0, jacobi_b: 0.0, pcd_alpha: 1.0}
+    - {lr: 0.003, dropout: 0.2, K: 5, jacobi_a: 0.0, jacobi_b: 0.0, pcd_alpha: 1.0}
+    - {lr: 0.01, dropout: 0.2, K: 10, jacobi_a: 0.5, jacobi_b: 0.5, pcd_alpha: 1.0}
+    - {lr: 0.003, dropout: 0.1, K: 20, jacobi_a: 1.0, jacobi_b: 1.0, pcd_alpha: 0.5}

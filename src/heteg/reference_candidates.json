@@ -1,0 +1,416 @@
+{
+  "DDInter2/APPNP": [
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "hidden_channels": 128,
+      "dropout": 0.5
+    }
+  ],
+  "DDInter2/ChebNet": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "DDInter2/FAGCN": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "DDInter2/G2Former": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "DDInter2/GATv2": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "DDInter2/GCN": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "DDInter2/GINE": [
+    {
+      "lr": 0.0005,
+      "weight_decay": 0.0001,
+      "hidden_channels": 64,
+      "dropout": 0.2,
+      "num_layers": 2
+    },
+    {
+      "lr": 5e-05,
+      "weight_decay": 0.01,
+      "hidden_channels": 32,
+      "dropout": 0.1,
+      "num_layers": 3
+    },
+    {
+      "hidden_channels": 256,
+      "num_layers": 3,
+      "dropout": 0.5,
+      "lr": 0.001,
+      "weight_decay": 1e-05
+    }
+  ],
+  "DDInter2/GPR-GNN": [
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "hidden_channels": 128,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 0.0001,
+      "hidden_channels": 128,
+      "dropout": 0.2,
+      "K": 2,
+      "alpha": 0.5
+    },
+    {
+      "hidden_channels": 256,
+      "dropout": 0.5,
+      "lr": 0.001,
+      "weight_decay": 1e-05,
+      "K": 10,
+      "Init": "SGC",
+      "alpha": 1,
+      "dprate": 0.5
+    }
+  ],
+  "DDInter2/GeneralConv": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "DDInter2/GraphSAGE": [
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "hidden_channels": 128,
+      "dropout": 0.5,
+      "num_layers": 3
+    }
+  ],
+  "DDInter2/GrokFormer": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "DDInter2/H2GCN": [
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "hidden_channels": 128,
+      "dropout": 0.5,
+      "num_layers": 3
+    }
+  ],
+  "DDInter2/JacobiGNN": [
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "dropout": 0.5
+    },
+    {
+      "lr": 0.003,
+      "weight_decay": 0.0001,
+      "dropout": 0.1,
+      "K": 20,
+      "jacobi_a": 1.0,
+      "jacobi_b": 1.0,
+      "pcd_alpha": 0.5
+    }
+  ],
+  "DDInter2/LINKX": [
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "hidden_channels": 128,
+      "dropout": 0.5,
+      "num_layers": 3
+    }
+  ],
+  "DDInter2/MixHop": [
+    {
+      "lr": 0.0005,
+      "weight_decay": 0.0001,
+      "hidden_channels": 64,
+      "dropout": 0.2,
+      "num_layers": 2
+    }
+  ],
+  "DDInter2/NodeFormer": [
+    {
+      "lr": 0.0005,
+      "weight_decay": 0.0001,
+      "hidden_channels": 64,
+      "dropout": 0.2,
+      "num_layers": 2
+    }
+  ],
+  "DDInter2/PDN": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    },
+    {
+      "lr": 0.001,
+      "weight_decay": 1e-05,
+      "hidden_channels": 256,
+      "dropout": 0.2,
+      "num_layers": 2
+    }
+  ],
+  "DDInter2/PNA": [
+    {
+      "lr": 0.0005,
+      "weight_decay": 0.0001,
+      "hidden_channels": 64,
+      "dropout": 0.2,
+      "num_layers": 2
+    }
+  ],
+  "DDInter2/SGFormer": [
+    {
+      "lr": 0.0005,
+      "weight_decay": 0.0001,
+      "hidden_channels": 64,
+      "dropout": 0.2,
+      "num_layers": 2
+    }
+  ],
+  "DDInter2/UniMP": [
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "hidden_channels": 128,
+      "dropout": 0.5,
+      "num_layers": 3
+    }
+  ],
+  "WebKB/APPNP": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5
+    }
+  ],
+  "WebKB/ChebNet": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "WebKB/FAGCN": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "WebKB/G2Former": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "WebKB/GATv2": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "WebKB/GCN": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "WebKB/GINE": [
+    {
+      "lr": 0.0005,
+      "weight_decay": 0.0001,
+      "hidden_channels": 64,
+      "dropout": 0.2,
+      "num_layers": 2
+    },
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "hidden_channels": 32,
+      "dropout": 0.0,
+      "num_layers": 3
+    },
+    {
+      "hidden_channels": 256,
+      "num_layers": 3,
+      "dropout": 0.5,
+      "lr": 0.001,
+      "weight_decay": 1e-05
+    }
+  ],
+  "WebKB/GPR-GNN": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5
+    }
+  ],
+  "WebKB/GeneralConv": [
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "hidden_channels": 128,
+      "dropout": 0.5,
+      "num_layers": 3
+    }
+  ],
+  "WebKB/GraphSAGE": [
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "hidden_channels": 128,
+      "dropout": 0.5,
+      "num_layers": 3
+    }
+  ],
+  "WebKB/GrokFormer": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "WebKB/H2GCN": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "WebKB/JacobiGNN": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "dropout": 0.5
+    }
+  ],
+  "WebKB/LINKX": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "WebKB/MixHop": [
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "hidden_channels": 128,
+      "dropout": 0.5,
+      "num_layers": 3
+    }
+  ],
+  "WebKB/NodeFormer": [
+    {
+      "lr": 0.0005,
+      "weight_decay": 0.0001,
+      "hidden_channels": 64,
+      "dropout": 0.2,
+      "num_layers": 2
+    }
+  ],
+  "WebKB/PDN": [
+    {
+      "lr": 0.0005,
+      "weight_decay": 0.0001,
+      "hidden_channels": 64,
+      "dropout": 0.2,
+      "num_layers": 2
+    }
+  ],
+  "WebKB/PNA": [
+    {
+      "lr": 0.0005,
+      "weight_decay": 0.0001,
+      "hidden_channels": 64,
+      "dropout": 0.2,
+      "num_layers": 2
+    }
+  ],
+  "WebKB/SGFormer": [
+    {
+      "lr": 0.01,
+      "weight_decay": 0.0,
+      "hidden_channels": 64,
+      "dropout": 0.5,
+      "num_layers": 2
+    }
+  ],
+  "WebKB/UniMP": [
+    {
+      "lr": 0.001,
+      "weight_decay": 0.0001,
+      "hidden_channels": 128,
+      "dropout": 0.5,
+      "num_layers": 3
+    }
+  ]
+}

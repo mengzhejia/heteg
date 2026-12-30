@@ -1,0 +1,15 @@
+{
+  "dataset": "AskUbuntu",
+  "kind": "node",
+  "archive": "data/ddinter2/atc/level1/encoding_source.zip",
+  "jsonl_member": "node.json",
+  "num_rows": 1676,
+  "model": "microsoft/deberta-v3-base",
+  "model_path": "models/deberta-v3-base",
+  "max_length": 512,
+  "dynamic_batch_padding": true,
+  "pooling": "last_hidden_state masked mean",
+  "feature_dim": 768,
+  "dtype": "float16",
+  "row_order": "original JSONL order"
+}

@@ -1,0 +1,27 @@
+# Qwen2.5-0.5B-Instruct pilot: standard LoRA, no quantization.
+seed: 42
+device: auto
+dtype: bfloat16
+max_length: 512
+max_new_tokens: 12
+batch_size: 1
+eval_batch_size: 8
+gradient_accumulation_steps: 16
+epochs: 3
+lr: 0.0001
+weight_decay: 0.01
+warmup_ratio: 0.03
+scheduler: cosine
+max_grad_norm: 1.0
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+gradient_checkpointing: true
+prompt: node_classification_v1
+checkpoint_steps: 20
+limits: {}
+threads: 4
+search:
+  space:
+    lr: [0.00005, 0.0001, 0.0002]
+    epochs: [3, 5]

@@ -1,0 +1,4 @@
+{
+  "WebKB": {"GCN":62.75,"GraphSAGE":84.06,"ChebNet":74.63,"APPNP":61.35,"NodeFormer":72.80,"SGFormer":74.29,"FAGCN":66.46,"GPR-GNN":71.78,"MixHop":79.59,"LINKX":70.40,"H2GCN":82.39,"JacobiGNN":74.20,"GrokFormer":52.72,"G2Former":74.40,"GATv2":71.99,"GeneralConv":85.71,"GINE":82.30,"UniMP":84.88,"PDN":76.53,"PNA":84.35},
+  "DDInter2": {"GCN":39.02,"GraphSAGE":53.22,"ChebNet":48.45,"APPNP":31.75,"NodeFormer":34.01,"SGFormer":57.52,"FAGCN":41.65,"GPR-GNN":51.44,"MixHop":28.05,"LINKX":63.01,"H2GCN":41.77,"JacobiGNN":39.86,"GrokFormer":25.30,"G2Former":52.98,"GATv2":65.40,"GeneralConv":66.11,"GINE":37.00,"UniMP":57.76,"PDN":60.14,"PNA":63.01}
+}

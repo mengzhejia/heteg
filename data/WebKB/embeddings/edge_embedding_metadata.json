@@ -1,0 +1,13 @@
+{
+  "dataset": "WebKB",
+  "num_original_edges": 14002,
+  "num_directed_edges": 28004,
+  "model": "microsoft/deberta-v3-base",
+  "max_length_per_text": 512,
+  "dynamic_batch_padding": true,
+  "pooling": "last_hidden_state masked mean",
+  "books_review_encoding": null,
+  "feature_dim": 768,
+  "dtype": "float16",
+  "edge_order": "Matches first half of mixhop_encoded/<dataset>/edge_index.npy; reuse each vector for reverse edge"
+}

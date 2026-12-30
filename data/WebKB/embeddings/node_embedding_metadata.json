@@ -1,0 +1,19 @@
+{
+  "dataset": "WebKB",
+  "model": "/workspace/lizhengpin/EdgeAttributed/models/deberta-v3-base",
+  "max_length": 256,
+  "pooling": "last_hidden_state masked mean",
+  "frozen": true,
+  "num_nodes": 7140,
+  "feature_dim": 768,
+  "classes": [
+    "course",
+    "department",
+    "faculty",
+    "other",
+    "project",
+    "staff",
+    "student"
+  ],
+  "edge_attributes_used": false
+}

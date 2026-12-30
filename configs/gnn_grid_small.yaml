@@ -1,0 +1,19 @@
+# Functional demonstration, not the full benchmark search space.
+seed: 42
+training:
+  device: auto
+  epochs: 5
+  patience: 5
+  warmup_epochs: 1
+  eval_period: 1
+model:
+  hidden_channels: 32
+  num_layers: 2
+  dropout: 0.5
+search:
+  strategy: grid
+  include_reference: false
+  trial_epochs: 3
+  patience: 3
+  space:
+    lr: [0.001, 0.003]
