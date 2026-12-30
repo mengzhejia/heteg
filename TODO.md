@@ -12,19 +12,19 @@
   任意模型、格式或平台都已验证；目前主要验证 Linux/Python 3.11/cu124。
 - 公开前固定正式版本、API 和实验配置，补充持续集成。
 
-## GitHub 公开之前
+## GitHub 维护与后续事项
 
-- 确认仓库名称、公开时间、作者、论文链接、引用格式与维护者信息。
+- 公开仓库为 https://github.com/mengzhejia/heteg；继续补充作者、论文链接、引用格式与维护者信息。
 - 确认自有代码的开源许可。许可证说明别人能否复制、修改和再发布；目前未选定，
-  因此这份目录没有擅自授予 MIT 或 Apache 权限，可先用于内部审阅。
+  因此这份目录没有擅自授予 MIT 或 Apache 权限，待确认后补充许可证。
 - 逐一确认复用代码的再分发权限。固定来源和 commit 保存在
   `src/heteg/_vendor/sources.json`，已有的 H2GB、SGFormer 许可文件保留在原处。
   NodeFormer、GPRGNN、JacobiConv、GrokFormer、G2Former、H2GCN 在原审计中
   尚未确认根目录许可，需要核对文件级条款或取得授权，不能由我们替上游授权。
-- 本地目录已包含完整原始数据和 embedding。公开前确认数据集分发条款、版本与
-  checksum，并确定较大 embedding 文件的分发方式（如 Git LFS 或单独托管）。
+- 本地目录已包含完整原始数据和 embedding。继续完善数据集分发条款、版本与
+  checksum；embedding 已通过 Git LFS 管理，原始文本使用普通 Git。
   数据、模型权重和 adapter 的许可与代码许可分别处理；环境和实验日志不提交进仓库。
-- 完成审阅后再初始化 Git、设置远端并上传。本轮没有执行远端上传或公开发布。
+- 本地 Git 已连接该公开仓库；更新代码和结果时提交后推送。PyPI 与 Conda 尚未发布。
 
 ## 以后做到 pip install
 

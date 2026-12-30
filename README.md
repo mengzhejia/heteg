@@ -3,6 +3,8 @@
 面向 WebKB、DDInter2 的 Python benchmark 包，统一提供 GNN、文本编码和 LLM
 节点分类接口。当前为本地可安装的开发版本 `0.3.0.dev0`，尚未发布到 PyPI 或 Conda。
 
+公开仓库：https://github.com/mengzhejia/heteg
+
 ## 文件结构
 
 ```text
